@@ -1,0 +1,130 @@
+.big-mother {
+  border: 1px solid red;
+  display: flex;
+  justify-content: space-between;
+  height: 30vh;
+  margin-bottom: 1rem;
+}
+
+.mother {
+  display: flex;
+}
+
+.children {
+  background-color: black;
+  width: 100px;
+  height: 100px;
+  color: white;
+}
+
+.children-m {
+  margin-right: 10px;
+}
+
+.mother2 {
+  display: flex;
+  justify-content: space-between;
+  border: 1px solid orange;
+  height: 30vh;
+  margin-bottom: 1rem;
+}
+
+.mother2-2 {
+  display: flex;
+  align-items: center;
+}
+
+.mother2-3 {
+  display: flex;
+  align-items: flex-end;
+}
+
+.mother3 {
+  display: flex;
+  justify-content: center;
+  height: 30vh;
+  border: 1px solid green;
+  margin-bottom: 1rem;
+}
+.div1 {
+  background-color: gray;
+  width: 200px;
+  height: 200px;
+  color: white;
+}
+
+.div2 {
+  background-color: black;
+  width: 100px;
+  height: 100px;
+  position: relative;
+  right: 150px;
+  top: 60px;
+  color: white;
+}
+
+.div1-4 {
+  background-color: black;
+  color: white;
+  width: 100px;
+  height: 100px;
+}
+
+.div2-4 {
+  background-color: gray;
+  color: white;
+  width: 100px;
+  height: 100px;
+  position: relative;
+  bottom: 50px;
+  left: 50px;
+}
+
+.mother4 {
+  border: 1px solid blue;
+  height: 30vh;
+  margin-bottom: 1rem;
+}
+
+.mother5 {
+  border: 1px solid purple;
+  height: 30vh;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+.big-box {
+  background-color: gray;
+  width: 400px;
+  height: 200px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.small-box1 {
+  background-color: black;
+  color: white;
+  width: 100px;
+  height: 100px;
+  position: relative;
+  right: 200px;
+}
+
+.small-box2 {
+  background-color: black;
+  color: white;
+  width: 100px;
+  height: 100px;
+}
+
+.small-box {
+  display: flex;
+  justify-content: space-between;
+}
+
+.small-box2-1 {
+  display: flex;
+  align-items: flex-end;
+}
